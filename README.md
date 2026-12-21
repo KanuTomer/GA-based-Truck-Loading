@@ -14,6 +14,8 @@ pinned: false
 
 Portfolio-style visual demo for a genetic-algorithm-based truck loading and route-packing workflow.
 
+**Live demo:** [adeadkid-3l-sdvrp-demo.hf.space/ga/](https://adeadkid-3l-sdvrp-demo.hf.space/ga/). It shares a Hugging Face Space with [neural-3l-sdvrp](https://github.com/KanuTomer/neural-3l-sdvrp), which plans the same kind of routes with a neural network and compares it with this proposed GA. The two demos use different packers, so their numbers are not comparable.
+
 This repository is the standalone web-app project for a visual GA-based truck loading demo. App development, commits, deployment, and future merges happen here while the original research prototype remains separate.
 
 ## Current Demo
